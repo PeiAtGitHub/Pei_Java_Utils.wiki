@@ -4,7 +4,7 @@ This class helps you build the String of Java RegEx.
 
 For Example:
 
-`JavaRegexBuilder.newBuilder().literal("Hello ").lettersIgnoreCase().atLeastOne()
+`JavaRegexBuilder.newBuilder().literal("Hello ").lettersIgnoreCase().oneOrMore()
 		.literal(" Welcome").anyChar().zeroOrMore().literal(" Visited Times: ")
 		.digit().atLeast(6).build();`
 
