@@ -6,7 +6,7 @@ For Example:
 
 `JavaRegexBuilder.newBuilder().literal("Hello ").lettersIgnoreCase().atLeastOne()
 		.literal(" Welcome").anyChar().zeroOrMore().literal(" Visited Times: ")
-		.digit().atLeast(6);`
+		.digit().atLeast(6).build();`
 
 returns the String:
 
